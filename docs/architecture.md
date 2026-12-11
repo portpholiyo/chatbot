@@ -22,7 +22,7 @@ Visitors reach the service only through a reverse proxy that terminates TLS and 
 | `internal/server/ratelimit.go` | Per-IP token bucket |
 | `internal/server/gapfilter.go` | Strips the leading `[GAP]` marker from the streamed answer |
 | `internal/llm/llm.go` | LLM client behind an interface: `Allowed()` guard, `Stream()` answer |
-| `internal/llm/prompts.go` | Guard prompt, answer prompt, refusal text |
+| `internal/llm/prompts.go` | Guard prompt, answer prompt, refusal text (scope: the owner and how to use the website, [ADR-0006](adr/0006-assistant-scope-includes-website-navigation.md)) |
 | `internal/knowledge/knowledge.go` | Embedded knowledge text and `[[MISSING: ...]]` parsing |
 | `internal/store/store.go` | pgx pool, embedded migrations, insert/history/count/list |
 | `Dockerfile` | Multi-stage build, distroless, non-root |
@@ -41,7 +41,7 @@ sequenceDiagram
   alt cap reached
     S-->>B: error event
   end
-  S->>G: is this about the owner?
+  S->>G: about the owner or the website?
   alt BLOCK or guard error (fail closed)
     S-->>B: canned refusal
   else ALLOW

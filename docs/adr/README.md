@@ -9,5 +9,6 @@ One file per significant decision: context, options, decision, consequences. Add
 | [0003](0003-interfaces-at-the-edges.md) | Interfaces at the edges (LLM, store) for testability | Accepted |
 | [0004](0004-embedded-migrations-advisory-lock.md) | Embedded migrations applied under an advisory lock | Accepted |
 | [0005](0005-hmac-ip-hashing-and-file-secrets.md) | HMAC-hashed IPs and file-based secrets | Accepted |
+| [0006](0006-assistant-scope-includes-website-navigation.md) | Assistant scope includes website navigation | Accepted |
 
 Template: [template.md](template.md)

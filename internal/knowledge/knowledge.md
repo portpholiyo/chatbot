@@ -11,6 +11,13 @@ The only contact route is contact@example.com.
 - Pronouns: they/them.
 - Primary language: Go.
 
+## The website
+- Home page: / shows the creations, a query box and the open-source projects.
+- Have a query?: /query/ sends a question and gives a query ID. No account is needed.
+- Track a query: /query/track/ shows the status and the reply for a query ID.
+- Open source: /open-source/ has the public projects, with architecture and design decisions.
+- Hosting and infrastructure details of the site are not shared.
+
 ## Projects
 - A self-hosted portfolio site with this chatbot as its backend.
 
